@@ -1,0 +1,20 @@
+{
+  "Breakfast": [
+    {"id": "b1", "name": "Veg Sandwich", "price": 40, "available": true},
+    {"id": "b2", "name": "Poha", "price": 35, "available": true},
+    {"id": "b3", "name": "Masala Dosa", "price": 60, "available": true}
+  ],
+  "Lunch": [
+    {"id": "l1", "name": "Paneer Butter Masala + Roti", "price": 90, "available": true},
+    {"id": "l2", "name": "Dal Tadka + Rice", "price": 70, "available": true},
+    {"id": "l3", "name": "Veg Biryani", "price": 85, "available": true}
+  ],
+  "Snacks": [
+    {"id": "s1", "name": "Samosa (2 pcs)", "price": 25, "available": true},
+    {"id": "s2", "name": "French Fries", "price": 45, "available": true}
+  ],
+  "Drinks": [
+    {"id": "d1", "name": "Tea", "price": 10, "available": true},
+    {"id": "d2", "name": "Cold Drink", "price": 30, "available": true}
+  ]
+}

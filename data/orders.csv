@@ -1,0 +1,5 @@
+order_id,timestamp,user_name,items,total,payment_method,status
+a471737d,2025-10-29 14:19:05,Employee,"[{""id"": ""b1"", ""name"": ""Veg Sandwich"", ""qty"": 1, ""price"": 40}]",40.0,Wallet / Paytm / PayU (Simulated),Placed
+ef83959c,2025-10-29 14:22:04,Employee,"[{""id"": ""b3"", ""name"": ""Masala Dosa"", ""qty"": 1, ""price"": 60}]",60.0,Wallet / Paytm / PayU (Simulated),Placed
+794fde1f,2025-10-29 19:32:55,Employee,"[{""id"": ""d1"", ""name"": ""Tea"", ""qty"": 1, ""price"": 10}, {""id"": ""d2"", ""name"": ""Cold Drink"", ""qty"": 1, ""price"": 30}]",40.0,Wallet / Paytm / PayU (Simulated),Placed
+90103811,2025-10-29 19:34:30,omkar,"[{""id"": ""b3"", ""name"": ""Masala Dosa"", ""qty"": 1, ""price"": 60}]",60.0,Cash on Pickup,Placed
