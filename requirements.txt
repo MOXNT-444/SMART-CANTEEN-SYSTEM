@@ -1,0 +1,11 @@
+streamlit
+pandas
+json
+numpy
+matplotlib
+uuid
+
+
+
+
+
